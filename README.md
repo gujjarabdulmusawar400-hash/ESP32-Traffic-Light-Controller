@@ -53,7 +53,7 @@ The project was designed and tested using the Wokwi ESP32 simulator.
 - `README.md` – Project documentation
 
 ## Wokwi Simulation
-[Open Project in Wokwi]([https://wokwi.com/](https://wokwi.com/projects/482959684125346817))
+[Open Project in Wokwi]([https://wokwi.com/](https://wokwi.com/projects/482959684125346817)
 
 ## Learning Outcomes
 Through this project, I practiced controlling multiple GPIO outputs, implementing timed sequences, and understanding how embedded systems execute instructions continuously.
