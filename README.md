@@ -60,11 +60,11 @@ Through this project, I practiced controlling multiple GPIO outputs, implementin
 
 ## Circuit Diagram
 
-![ESP32 Multiple LED Controller Circuit](circuit%204.PNG)
+![ESP32 Traffic Light Controller Circuit](cirucit%204.PNG)
 
 ## Simulation Result
 
-![ESP32 Multiple LED Controller Simulation](simulation%204.PNG)
+![ESP32 Traffic Light Controller Simulation](simulation%204.PNG)
 
 
 ## Author
