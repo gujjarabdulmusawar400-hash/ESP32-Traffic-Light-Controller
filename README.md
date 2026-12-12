@@ -58,6 +58,15 @@ The project was designed and tested using the Wokwi ESP32 simulator.
 ## Learning Outcomes
 Through this project, I practiced controlling multiple GPIO outputs, implementing timed sequences, and understanding how embedded systems execute instructions continuously.
 
+## Circuit Diagram
+
+![ESP32 Multiple LED Controller Circuit](circuit%204.PNG)
+
+## Simulation Result
+
+![ESP32 Multiple LED Controller Simulation](simulation%204.PNG)
+
+
 ## Author
 **Embedded Systems & ESP32 Learning Portfolio**
 
